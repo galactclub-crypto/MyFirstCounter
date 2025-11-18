@@ -1,0 +1,91 @@
+       body {
+            font-family: "Segoe UI", sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background: radial-gradient(circle at top, #1a1a1a, #0d0d0d);
+            color: #fff;
+        }
+
+        .container {
+            background: rgba(30, 30, 30, 0.7);
+            backdrop-filter: blur(12px);
+            padding: 35px 25px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+            text-align: center;
+            width: 90%;
+            max-width: 380px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .title {
+            font-size: 22px;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+            opacity: 0.8;
+        }
+
+        #number {
+            font-size: 80px;
+            margin: 0 0 25px;
+            font-weight: 700;
+            text-shadow: 0 0 15px rgba(0, 150, 255, 0.6);
+        }
+
+        .btn {
+            padding: 14px 22px;
+            margin: 7px 0;
+            border: none;
+            border-radius: 10px;
+            font-size: 18px;
+            cursor: pointer;
+            width: 100%;
+            transition: 0.2s ease;
+        }
+
+        .plus {
+            background: linear-gradient(135deg, #008cff, #005eff);
+            color: white;
+            box-shadow: 0 0 12px rgba(0, 140, 255, 0.5);
+        }
+
+        .minus {
+            background: linear-gradient(135deg, #ff004c, #b30033);
+            color: white;
+            box-shadow: 0 0 12px rgba(255, 0, 80, 0.4);
+        }
+
+        .reset {
+            background: linear-gradient(135deg, #444, #222);
+            color: white;
+        }
+
+        .save {
+            background: linear-gradient(135deg, #00c853, #009c3d);
+            color: white;
+            box-shadow: 0 0 12px rgba(0, 255, 120, 0.4);
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+        }
+
+        .btn:active {
+            transform: scale(0.96);
+            opacity: 0.8;
+        }
+
+        @media (min-width: 400px) {
+            .btn {
+                width: auto;
+                margin: 7px;
+            }
+            .btn-wrapper {
+                display: flex;
+                justify-content: center;
+                flex-wrap: wrap;
+            }
+        }
